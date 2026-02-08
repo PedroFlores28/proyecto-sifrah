@@ -74,7 +74,6 @@ const menuItems: MenuItem[] = [
     icon: <FaUsers size={18} />,
     submenu: [
       { name: 'Mi Red', href: '/dashboard/organizacion/red' },
-      { name: 'Árbol', href: '/dashboard/organizacion/arbol' },
     ]
   },
   {
@@ -101,7 +100,7 @@ const menuItems: MenuItem[] = [
       { name: 'Capacitación', href: '/dashboard/herramientas/capacitacion' },
     ]
   },
-  { name: 'PERFIL', icon: <FaUser size={18} />, href: '/dashboard/perfil' },
+  { name: 'PERFIL', icon: <FaUser size={18} />, href: '/dashboard/profile' },
 ];
 
 export default function Sidebar() {
