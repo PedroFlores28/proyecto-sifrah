@@ -80,7 +80,8 @@ const menuItems: MenuItem[] = [
     name: 'COMISIONES',
     icon: <CustomCommissionsIcon size={18} />,
     submenu: [
-      { name: 'Historial', href: '/dashboard/comisiones/historial' },
+      { name: 'Monedero', href: '/dashboard/comisiones/monedero' },
+      { name: 'Movimientos', href: '/dashboard/comisiones/movimientos' },
       { name: 'Retiros', href: '/dashboard/comisiones/retiros' },
     ]
   },
